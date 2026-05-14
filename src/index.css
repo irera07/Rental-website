@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Lato", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #006b5a;
+  --color-primary-container: #84dcc6;
+  --color-on-primary-container: #006252;
+  
+  --color-secondary: #4c653b;
+  --color-secondary-container: #ceecb6;
+  
+  --color-tertiary: #525c8c;
+  --color-tertiary-container: #bfc9ff;
+  
+  --color-background: #e5fff9;
+  --color-surface: #ffffff;
+  --color-surface-variant: #cee8e2;
+  
+  --color-on-background: #071f1c;
+  --color-on-surface-variant: #3e4945;
+  
+  --color-soft-sky: #D6EDFF;
+  --color-late-red: #E57373;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  
+  --shadow-soft: 0 10px 20px rgba(40, 63, 59, 0.08);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-sans antialiased;
+  }
+}
+
+.markdown-body {
+  @apply text-on-background leading-relaxed;
+}
+
+.lift-hover {
+  @apply transition-transform duration-200 hover:-translate-y-1 hover:shadow-lg;
+}

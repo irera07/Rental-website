@@ -1,0 +1,8 @@
+{
+  "name": "RentalPro",
+  "description": "A seamless, fintech-inspired property management suite for modern landlords and tenants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
